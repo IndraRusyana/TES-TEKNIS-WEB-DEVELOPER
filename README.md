@@ -5,9 +5,9 @@
 Aplikasi RESTful API sederhana untuk mengelola data kepegawaian (Pegawai, Jabatan, SKPD, Unit Kerja). Project ini dibuat untuk memenuhi persyaratan **Tes Teknis Web Developer (PHP + Laravel)**.
 
 **Teknologi:**
-* **Framework:** Laravel 11 / 12
-* **Language:** PHP 8.x
-* **Database:** MySQL / MariaDB
+* **Framework:** Laravel 12
+* **Language:** PHP 8.2
+* **Database:** MySQL
 
 ---
 
